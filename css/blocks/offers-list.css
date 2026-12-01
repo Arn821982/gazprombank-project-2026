@@ -1,0 +1,22 @@
+.offers-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+  
+}
+
+.offers-list--new {
+  display: grid;
+    grid-template-columns: 300px 1fr 280px 2fr;
+   margin: 0;
+   padding: 0;
+}
+
+.offers-list__item--size-flat {
+grid-row: span 2;
+}
+
+

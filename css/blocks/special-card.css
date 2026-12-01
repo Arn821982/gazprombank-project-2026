@@ -1,0 +1,156 @@
+.special-card {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  height: 280px;
+  padding: 30px 0 0;
+  border-radius: 16px;
+  background: #F4F6FA;
+}
+
+.special-card__link {
+  display: flex;
+  align-items: center;
+  gap: 110px;
+  
+}
+
+
+.special-card__heading {
+  margin: 0 30px 8px;
+  color: #1E222E;
+  text-align: center;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 28px;
+ 
+}
+
+.special__heading-text {
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 36px;
+  color: #1E222E;
+  margin: 0 100px 40px;
+}
+
+.special-card__text {
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 20px;
+  color: #1E222E;
+  margin: 0 30px 54px 30px;
+}
+
+.special-card__icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  background: #5E81FF;
+  color: #FFFFFF;
+  padding: 10px;
+  margin:  0 0 0 0;
+}
+
+.special-card--large {
+  width: 300px;
+  height: 280px;
+}
+
+.special-card--large .special-card__heading {
+  text-align: left;
+  margin: 0 30px 8px 30px;
+}
+
+.special-card--large .special-card__text {
+  text-align-last: left;
+    width: 240px;
+    margin: 0 30px 26px 30px;
+  
+}
+
+.special-card--big {
+  width: 280px;
+  height: 580px;
+ padding: 30px 0 0;
+  background: #5E81FF;
+}
+
+.special-card__list {
+  display: flex;
+    flex-direction: column;
+    list-style: none;
+    margin: 0 30px 74px 0;
+    gap: 8px 12px;
+ }
+
+.special-card--big .special-card__link {
+  display: flex;
+  gap: 0;
+}
+
+.special-card--big .special-card__heading {
+  text-align: left;
+  color: #FFFFFF;
+  margin: 0 30px 8px;
+}
+
+.special-card--big .special-card__text {
+  color: #FFFFFF;
+  margin: 0 30px 12px 30px;
+}
+
+.special-card--big .special-card__icon {
+  border-radius: 8px;
+  background: #FF8516;
+margin:  0 0 0 90px;
+}
+
+
+.special-card__link-text {
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 20px;
+  color: #FFFFFF;
+  margin: 0 8px;
+ 
+}
+
+
+
+.special-card--right .special-card__heading {
+  text-align: left;
+}
+
+.special-card--accept {
+  width: 620px;
+  height: 280px;
+}
+
+.special-card--accept .special-card__heading {
+ text-align: left;
+}
+
+.special-card--accept .special-card__text {
+  margin: 0 30px 74px;
+}
+
+.special-card--accept .special-card__link{
+  gap: 430px;
+}
+
+.special-card--botom .special-card__heading {
+ text-align: left;
+}
+
+.special-card--botom .special-card__text {
+  margin: 0 30px 34px;
+}
+
+.special__wrapper {
+  display: grid;
+  padding: 0;
+  margin: 0 0 100px;
+  width: 100%;
+}
+
